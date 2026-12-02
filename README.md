@@ -38,7 +38,7 @@ Total: **143,175** lines of code across **547** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 282 · **Forks**: 17 · **Open issues**: 14 · **Contributors**: 10
+- **Stars**: 283 · **Forks**: 17 · **Open issues**: 14 · **Contributors**: 10
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **143,175** lines of code across **547** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 4 | 7 | 2 | 0 | 0 | 11 |
-| last60d | 2026-10-02 | 6 | 43 | 2 | 1 | 0 | 107 |
-| 90d | 2026-09-02 | 6 | 45 | 2 | 1 | 0 | 107 |
-| last180d | 2026-06-04 | 8 | 54 | 2 | 3 | 0 | 156 |
-| 360d | 2025-12-06 | 16 | 64 | 2 | 13 | 1 | 501 |
-| last720d | 2024-12-11 | 16 | 64 | 2 | 13 | 1 | 505 |
+| 30d | 2026-11-02 | 4 | 7 | 2 | 0 | 0 | 11 |
+| last60d | 2026-10-03 | 6 | 43 | 2 | 1 | 0 | 107 |
+| 90d | 2026-09-03 | 6 | 45 | 2 | 1 | 0 | 107 |
+| last180d | 2026-06-05 | 8 | 54 | 2 | 3 | 0 | 156 |
+| 360d | 2025-12-07 | 16 | 64 | 2 | 13 | 1 | 501 |
+| last720d | 2024-12-12 | 16 | 64 | 2 | 13 | 1 | 505 |
 
 ## Release assets
 
@@ -64,14 +64,6 @@ Total: **143,175** lines of code across **547** files in the top 5 languages.
 | [unifly-macos-arm64](https://github.com/hyperb1iss/unifly/releases/download/v0.15.0/unifly-macos-arm64) | 14.6 MiB | `native/darwin/arm64` |
 | [unifly-windows-amd64.exe](https://github.com/hyperb1iss/unifly/releases/download/v0.15.0/unifly-windows-amd64.exe) | 17.5 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/unifly). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.15.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for unifly lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `unifly` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +73,4 @@ Install metadata for unifly lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:17:15Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:48:41Z._
