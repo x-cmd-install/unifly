@@ -48,12 +48,12 @@ Total: **143,175** lines of code across **547** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 4 | 6 | 2 | 0 | 0 | 6 |
-| last60d | 2026-10-07 | 6 | 43 | 2 | 1 | 0 | 21 |
-| 90d | 2026-09-07 | 6 | 45 | 2 | 1 | 0 | 107 |
-| last180d | 2026-06-09 | 8 | 54 | 2 | 3 | 0 | 150 |
-| 360d | 2025-12-11 | 16 | 64 | 2 | 13 | 1 | 501 |
-| last720d | 2024-12-16 | 16 | 64 | 2 | 13 | 1 | 505 |
+| 30d | 2026-11-08 | 2 | 4 | 2 | 0 | 0 | 6 |
+| last60d | 2026-10-09 | 6 | 43 | 2 | 1 | 0 | 21 |
+| 90d | 2026-09-09 | 6 | 45 | 2 | 1 | 0 | 107 |
+| last180d | 2026-06-11 | 8 | 54 | 2 | 3 | 0 | 150 |
+| 360d | 2025-12-13 | 16 | 64 | 2 | 13 | 1 | 501 |
+| last720d | 2024-12-18 | 16 | 64 | 2 | 13 | 1 | 505 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for unifly lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:34:09Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:12:36Z._
