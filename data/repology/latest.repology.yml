@@ -22,6 +22,17 @@
     - hyperb1iss@aur
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: unifly
+  visiblename: unifly
+  version: 0.15.0
+  origversion: null
+  status: newest
+  summary: Elegant UniFi network management CLI & TUI - for humans and agents
+  maintainers:
+    - beneritter@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: unifly
   visiblename: unifly

@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 21756824,
       "digest": "sha256:499c37fec104f906433859bddeb86c1674f89a054a00ca28c5de4371f28f5e54",
-      "download_count": 109,
+      "download_count": 114,
       "created_at": "2026-11-16T08:42:46Z",
       "updated_at": "2026-11-16T08:42:48Z",
       "browser_download_url": "https://github.com/hyperb1iss/unifly/releases/download/v0.15.0/unifly-linux-amd64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 18321920,
       "digest": "sha256:ac3c71dfe89b733982238c5d91dc03c924e958e856609df0427c3a72c97ba770",
-      "download_count": 61,
+      "download_count": 62,
       "created_at": "2026-11-16T08:42:46Z",
       "updated_at": "2026-11-16T08:42:48Z",
       "browser_download_url": "https://github.com/hyperb1iss/unifly/releases/download/v0.15.0/unifly-windows-amd64.exe"
