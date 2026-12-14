@@ -14,11 +14,11 @@ x install unifly
 
 ## Code insight
 
-Total: **143,175** lines of code across **547** files in the top 5 languages.
+Total: **143,622** lines of code across **547** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 126,107 | 2,451 | 13,411 | 509 |
+| Rust | 126,556 | 2,462 | 13,475 | 509 |
 | Json | 12,825 | 0 | 0 | 10 |
 | Sass | 1,743 | 137 | 356 | 9 |
 | Html | 626 | 0 | 21 | 14 |
@@ -33,7 +33,7 @@ Total: **143,175** lines of code across **547** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.15.0` (2026-11-16)
-- **Last commit**: 2026-11-16
+- **Last commit**: 2026-12-13
 - **Assets in release**: 4
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **143,175** lines of code across **547** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 64 · **Open PRs**: 2 · **Closed issues**: 13 · **Open issues**: 1 · **Commits**: 505
+- **Releases**: 16 · **Merged PRs**: 66 · **Open PRs**: 0 · **Closed issues**: 14 · **Open issues**: 0 · **Commits**: 507
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 4 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 5 | 15 | 2 | 0 | 0 | 15 |
-| 90d | 2026-09-14 | 6 | 45 | 2 | 1 | 0 | 107 |
-| last180d | 2026-06-16 | 8 | 54 | 2 | 3 | 0 | 150 |
-| 360d | 2025-12-18 | 16 | 64 | 2 | 13 | 1 | 501 |
-| last720d | 2024-12-23 | 16 | 64 | 2 | 13 | 1 | 505 |
+| 30d | 2026-11-14 | 2 | 4 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-15 | 5 | 17 | 0 | 0 | 0 | 17 |
+| 90d | 2026-09-15 | 6 | 47 | 0 | 1 | 0 | 109 |
+| last180d | 2026-06-17 | 8 | 56 | 0 | 3 | 0 | 152 |
+| 360d | 2025-12-19 | 16 | 66 | 0 | 14 | 0 | 503 |
+| last720d | 2024-12-24 | 16 | 66 | 0 | 14 | 0 | 507 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for unifly lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:33:52Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:28:57Z._
