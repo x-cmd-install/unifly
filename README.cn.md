@@ -14,14 +14,14 @@ x install unifly
 
 ## 代码洞察
 
-合计: **163,032** 行代码（覆盖前 5 种语言、共 **573** 个文件）。
+合计: **186,666** 行代码（覆盖前 5 种语言、共 **653** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 132,851 | 2,465 | 13,847 | 534 |
-| Json | 25,929 | 0 | 0 | 11 |
-| Sass | 1,743 | 137 | 356 | 9 |
-| Html | 626 | 0 | 21 | 14 |
+| Rust | 155,374 | 2,842 | 15,845 | 615 |
+| Json | 27,023 | 0 | 0 | 13 |
+| Sass | 1,745 | 139 | 358 | 9 |
+| Html | 625 | 0 | 21 | 11 |
 | JavaScript | 557 | 39 | 79 | 5 |
 
 ## 源代码
@@ -32,7 +32,7 @@ x install unifly
 
 ## 发布
 
-- **最新版本**: `v0.17.0` (2026-12-22)
+- **最新版本**: `v0.18.0` (2026-12-23)
 - **最近提交**: 2026-12-23
 - **Release 含资产**: 4 个
 
@@ -42,27 +42,27 @@ x install unifly
 
 ## 累计统计
 
-- **发布数**: 18 · **已合并 PR**: 70 · **开放 PR**: 0 · **已关闭 issue**: 14 · **开放 issue**: 0 · **提交数**: 513
+- **发布数**: 19 · **已合并 PR**: 73 · **开放 PR**: 0 · **已关闭 issue**: 14 · **开放 issue**: 0 · **提交数**: 517
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 4 | 0 | 0 | 0 | 8 |
-| last60d | 2026-10-24 | 7 | 15 | 0 | 0 | 0 | 20 |
-| 90d | 2026-09-24 | 8 | 50 | 0 | 1 | 0 | 115 |
-| last180d | 2026-06-26 | 9 | 60 | 0 | 3 | 0 | 157 |
-| 360d | 2025-12-28 | 18 | 70 | 0 | 14 | 0 | 509 |
-| last720d | 2025-01-02 | 18 | 70 | 0 | 14 | 0 | 513 |
+| 30d | 2026-11-24 | 3 | 7 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-25 | 8 | 17 | 0 | 0 | 0 | 24 |
+| 90d | 2026-09-25 | 9 | 52 | 0 | 1 | 0 | 119 |
+| last180d | 2026-06-27 | 10 | 63 | 0 | 3 | 0 | 161 |
+| 360d | 2025-12-29 | 19 | 73 | 0 | 14 | 0 | 513 |
+| last720d | 2025-01-03 | 19 | 73 | 0 | 14 | 0 | 517 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [unifly-linux-amd64](https://github.com/hyperb1iss/unifly/releases/download/v0.17.0/unifly-linux-amd64) | 21.6 MiB | `native/linux/x64` |
-| [unifly-linux-arm64](https://github.com/hyperb1iss/unifly/releases/download/v0.17.0/unifly-linux-arm64) | 18.0 MiB | `native/linux/arm64` |
-| [unifly-macos-arm64](https://github.com/hyperb1iss/unifly/releases/download/v0.17.0/unifly-macos-arm64) | 15.3 MiB | `native/darwin/arm64` |
-| [unifly-windows-amd64.exe](https://github.com/hyperb1iss/unifly/releases/download/v0.17.0/unifly-windows-amd64.exe) | 18.5 MiB | `native/win/x64` |
+| [unifly-linux-amd64](https://github.com/hyperb1iss/unifly/releases/download/v0.18.0/unifly-linux-amd64) | 22.6 MiB | `native/linux/x64` |
+| [unifly-linux-arm64](https://github.com/hyperb1iss/unifly/releases/download/v0.18.0/unifly-linux-arm64) | 18.9 MiB | `native/linux/arm64` |
+| [unifly-macos-arm64](https://github.com/hyperb1iss/unifly/releases/download/v0.18.0/unifly-macos-arm64) | 16.1 MiB | `native/darwin/arm64` |
+| [unifly-windows-amd64.exe](https://github.com/hyperb1iss/unifly/releases/download/v0.18.0/unifly-windows-amd64.exe) | 19.5 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ unifly 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:15:17Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:04:04Z._
