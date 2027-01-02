@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 24755208,
       "digest": "sha256:d2e8ef77735a775409dcfdb822e92193ca53d5fda73ec5d5f568f35e97d89628",
-      "download_count": 13,
+      "download_count": 33,
       "created_at": "2026-12-31T22:22:14Z",
       "updated_at": "2026-12-31T22:22:16Z",
       "browser_download_url": "https://github.com/hyperb1iss/unifly/releases/download/v0.19.0/unifly-linux-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 20545376,
       "digest": "sha256:63001eb37c78e89cfc80de5379ddf09a30bfa1a14f54ed56ee59d27644e5b666",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-31T22:22:14Z",
       "updated_at": "2026-12-31T22:22:25Z",
       "browser_download_url": "https://github.com/hyperb1iss/unifly/releases/download/v0.19.0/unifly-linux-arm64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 17575056,
       "digest": "sha256:c855fd125ced787c7d4ad57662e481003d3e06df369ad536d11cae92afad92b7",
-      "download_count": 11,
+      "download_count": 45,
       "created_at": "2026-12-31T22:22:14Z",
       "updated_at": "2026-12-31T22:22:32Z",
       "browser_download_url": "https://github.com/hyperb1iss/unifly/releases/download/v0.19.0/unifly-macos-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 21401088,
       "digest": "sha256:c7aa40666d9c7619f60129e47659943442315763c6419bc5e462ceb641d44a76",
-      "download_count": 3,
+      "download_count": 8,
       "created_at": "2026-12-31T22:22:14Z",
       "updated_at": "2026-12-31T22:22:30Z",
       "browser_download_url": "https://github.com/hyperb1iss/unifly/releases/download/v0.19.0/unifly-windows-amd64.exe"
